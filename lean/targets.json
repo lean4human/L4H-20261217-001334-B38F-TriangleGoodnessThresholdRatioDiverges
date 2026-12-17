@@ -9,5 +9,37 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001334-B38F-TriangleGoodnessThresholdRatioDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "841b8ee2cbc8fde1b9672c92c7e50447435b48c495f2c963fefdb03445768b00",
+      "source": {
+        "revision": "eb44b0c277904e25dd2e10a47bc908dfba5ec2ca",
+        "path": "README.md",
+        "sha256": "02138d9fd9243de199bc2a70182ad77e78d07ee55c2d9abc436f7cd474b5ecc7",
+        "authors": [
+          "S. A. Burr",
+          "Paul Erdős",
+          "R. J. Faudree",
+          "C. C. Rousseau",
+          "R. H. Schelp"
+        ],
+        "locator": "Section 5, ‘Question’, printed page 202, final sentence.",
+        "prior_credit": "Brandt proved that the threshold is strictly less than 84 times the order for all sufficiently large orders. Nikiforov and Rousseau also proved a linear upper bound using connected regular graphs. Liesegang later formalized the negative answer in Lean."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does $F(n)/n$ tend to $+\\infty$ as $n\\to\\infty$? Equivalently, for every real $C$ is there an integer $N$ such that $F(n)/n>C$ for every integer $n\\ge N$ with $n\\ge2$?",
+          "title": "Does the edge threshold for triangle goodness grow faster than linearly?",
+          "value": "Makes the universal edge threshold and the limit quantifiers explicit so the published disproof can be checked against the original question."
+        },
+        "zh": {
+          "statement": "当 $n\\to\\infty$ 时，$F(n)/n$ 是否趋于 $+\\infty$？也就是说，对任意实数 $C$，是否存在整数 $N$，使每个满足 $n\\ge N$ 且 $n\\ge2$ 的整数 $n$ 都有 $F(n)/n>C$？",
+          "title": "三角形良图的全称边数阈值是否超线性增长？",
+          "value": "明确全称边数阈值和极限的量词，使已发表的否证可以与原问题逐项核对。"
+        }
+      }
+    }
+  }
 }
